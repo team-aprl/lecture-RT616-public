@@ -3,7 +3,7 @@
 ---
 ## Lecture Materials — Fall 2026
 
-Last checked against the course materials folder: 2026-11-23.
+Last checked against the course materials folder: 2026-11-30.
 
 [Course materials on Google Drive](https://drive.google.com/drive/folders/1gM1mRi-DeptQ_AWnFm49nrRHVkyv2-MK) · [Slides (public), short link](https://tinyurl.com/RT616-26F-slides)
 
@@ -31,6 +31,7 @@ Last checked against the course materials folder: 2026-11-23.
 | w13-1 | 2026-11-16 | About Final Project – Writing a paper in the LLM review era | Slides | [Open slides](https://docs.google.com/presentation/d/1uHUTVgxIKjfJN-KOjFzYaVqqc296WLdRyrCy0UULUqQ/edit?usp=drivesdk) |
 | w13-2 | 2026-11-18 | A History of Robot Intelligence and VLAs - Part 1 | Slides | [Open slides](https://docs.google.com/presentation/d/1WHLjVZ71YxJGZIhwwJgH8DRC3elpWrdBOkf0IQeWR2g/edit?slide=id.g40a0b78563f_1_0#slide=id.g40a0b78563f_1_0) |
 | w14-1 | 2026-11-23 | A History of Robot Intelligence and VLAs - Part 2 | Slides | [Open slides](https://docs.google.com/presentation/d/1-ggWXAgIIOHV4bSLsNvtsRpqnUA5VDi8D15mbPgKgE8/edit?usp=drivesdk) |
+| w15-1 | 2026-11-30 | Visual Language Navigation | Slides | [Open slides](https://docs.google.com/presentation/d/1uo2oZkJ-oMgtQflG-y4PrguxrzBJU-4ERr2QBOK2H9c/edit?usp=drivesdk) |
 
 Week/session labels and dates for slide decks follow the source filenames. The W7–W8 schedule follows the [orientation schedule](https://docs.google.com/presentation/d/17vOuniCPKcUJf647MsEARGbWUyKl7LwuZVaRBLfZCx8/edit?usp=drivesdk). Links open the original materials on Google Drive.
 
